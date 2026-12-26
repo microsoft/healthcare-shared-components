@@ -9,7 +9,7 @@
     <PackageVersion Include="Azure.Storage.Common" Version="12.29.1" />
     <PackageVersion Include="DistributedLock.SqlServer" Version="1.0.7" />
     <PackageVersion Include="Ensure.That" Version="10.1.0" />
-    <PackageVersion Include="Google.Protobuf" Version="3.37.0" />
+    <PackageVersion Include="Google.Protobuf" Version="3.37.1" />
     <PackageVersion Include="Medino" Version="3.0.9" />
     <PackageVersion Include="Medino.Extensions.DependencyInjection" Version="3.0.9" />
     <PackageVersion Include="Microsoft.ApplicationInsights" Version="3.2.0" />
